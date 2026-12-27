@@ -25,7 +25,7 @@ const signatureAwards = [
 ];
 const navItems = [['/', 'Home'], ['/story', 'The story'], ['/trophies', 'Trophy room'], ['/teams', 'Teams'], ['/creators', 'Creators'], ['/founders', 'Founders'], ['/partners', 'Partner with us']];
 const founderPhotos: Record<string,string> = Object.fromEntries(['thug','mortal','goldy','sumit'].map(name => ["assets/img/"+name+".jpg", "/img/founders/"+name+".webp"]));
-const imagePath = (path?: string) => path ? founderPhotos[path] || (/^https?:\/\//i.test(path) ? path : (path.startsWith('/') ? path : `/${path.replace(/^\/?assets\//, '')}`)) : '';
+const imagePath = (path?: string) => path ? founderPhotos[path] || (/^https?:\/\//i.test(path) ? path : (path.startsWith('/') ? path : `/${path.replace(/^\/?(public\/|assets\/)/, '')}`)) : '';
 
 function Brand() { return <Link to="/" className="brand" aria-label="S8UL home"><img className="brand-logo" src={logo} alt="S8UL" /></Link>; }
 function Header() {
