@@ -195,3 +195,19 @@
 .team-list .team-index,
 .team-list .team-expand { color: #876017; }
 .team-list .team-summary:hover { background: #eaf1f6; }
+
+/* Show the complete award artwork in every roster, including portrait posters. */
+.explorer-card .team-picture-result,
+.player-award-picture .team-picture-result {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #e5edf2;
+}
+.explorer-card .team-picture-result img,
+.player-award-picture .team-picture-result img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
