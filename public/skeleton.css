@@ -1,0 +1,26 @@
+body:has(.skeleton-page) { margin: 0; background: #f1f5fa; }
+.skeleton-page { background: linear-gradient(120deg, #f8fafc, #eaf1fa); min-height: 65vh; overflow: hidden; }
+.skeleton-header { height: 82px; padding: 0 6%; display: flex; align-items: center; justify-content: space-between; background: #fff; border-bottom: 1px solid #dbe4ef; box-sizing: border-box; }
+.skeleton-block { display: block; position: relative; overflow: hidden; border-radius: 10px; background: #dbe5f0; }
+.skeleton-block::after { content: ''; position: absolute; inset: 0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, #ffffff80, transparent); animation: skeleton-shimmer 1.6s ease-in-out infinite; }
+.skeleton-logo { width: 44px; height: 48px; }
+.skeleton-nav { width: min(52vw, 650px); height: 34px; border-radius: 30px; }
+.skeleton-hero { min-height: min(70vh, 630px); display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 5%; padding: 5% 7%; box-sizing: border-box; }
+.skeleton-copy { display: grid; justify-items: start; gap: 16px; }
+.skeleton-kicker { width: 28%; height: 13px; }
+.skeleton-title { width: 85%; height: clamp(65px, 12vw, 170px); }
+.skeleton-line { width: 95%; height: 16px; }
+.skeleton-line.short { width: 65%; }
+.skeleton-button { width: 145px; height: 43px; margin-top: 10px; border-radius: 24px; }
+.skeleton-art { width: 100%; aspect-ratio: 1 / 1; border-radius: 28px; }
+.skeleton-compact { min-height: 0; padding: 18px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; box-sizing: border-box; }
+.skeleton-compact .skeleton-block { aspect-ratio: 3 / 4; }
+@keyframes skeleton-shimmer { to { transform: translateX(100%); } }
+@media (max-width: 760px) {
+  .skeleton-header { height: 65px; padding: 0 16px; }
+  .skeleton-nav { width: 90px; }
+  .skeleton-hero { grid-template-columns: 1fr; min-height: 0; gap: 24px; padding: 28px 18px; }
+  .skeleton-art { max-height: 330px; aspect-ratio: 4 / 3; }
+  .skeleton-compact { grid-template-columns: repeat(2, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .skeleton-block::after { animation: none; } }

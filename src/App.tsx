@@ -18,7 +18,17 @@ import { motion } from 'framer-motion';
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Menu, X } from 'lucide-react';
 import archive from './data/archive.json';
 const Story = lazy(() => import('./story/Story'));
-function RocketLoader() { return <div className="rocket-loader" role="status"><img src="/img/rocket-loading.webp" width="72" height="72" alt="" /><span>Loading…</span></div>; }
+function SkeletonLoader({ compact = false }: { compact?: boolean }) {
+  return <div className={compact ? 'skeleton-compact' : 'skeleton-page'} role="status" aria-label="Loading">
+    {compact ? <div aria-hidden="true" style={{ display: 'contents' }}>
+      <i className="skeleton-block" /><i className="skeleton-block" /><i className="skeleton-block" />
+    </div> : <div className="skeleton-hero" aria-hidden="true">
+      <div className="skeleton-copy"><i className="skeleton-block skeleton-kicker" /><i className="skeleton-block skeleton-title" />
+        <i className="skeleton-block skeleton-line" /><i className="skeleton-block skeleton-line short" /><i className="skeleton-block skeleton-button" /></div>
+      <i className="skeleton-block skeleton-art" />
+    </div>}
+  </div>;
+}
 const TrophyStage = lazy(() => import('./TrophyStage'));
 
 type Creator = { name: string; role?: string; game?: string; image?: string; links?: { label: string; url: string }[] };
@@ -61,7 +71,7 @@ function Layout() {
     return () => { window.clearTimeout(timer); observer?.disconnect(); };
   }, [location.pathname]);
   const adminRoute = location.pathname.startsWith('/admin');
-  return <>{!adminRoute && <Header />}<main><Suspense fallback={<RocketLoader/>}><Routes><Route path="/" element={<Home />} /><Route path="/story" element={<Story />} /><Route path="/trophies" element={<TrophyRoom />} /><Route path="/teams" element={<Teams />} /><Route path="/admin" element={<AdminDashboard />} /><Route path="/admin/pictures" element={<Teams admin />} /><Route path="/creators" element={<Creators />} /><Route path="/live" element={<S8ulLivePage />} /><Route path="/founders" element={<Founders />} /><Route path="/partners" element={<Partners />} /><Route path="/jerseys" element={<JerseyShop />} /><Route path="*" element={<Home />} /></Routes></Suspense></main>{!adminRoute && <Footer />}</>;
+  return <>{!adminRoute && <Header />}<main><Suspense fallback={<SkeletonLoader/>}><Routes><Route path="/" element={<Home />} /><Route path="/story" element={<Story />} /><Route path="/trophies" element={<TrophyRoom />} /><Route path="/teams" element={<Teams />} /><Route path="/admin" element={<AdminDashboard />} /><Route path="/admin/pictures" element={<Teams admin />} /><Route path="/creators" element={<Creators />} /><Route path="/live" element={<S8ulLivePage />} /><Route path="/founders" element={<Founders />} /><Route path="/partners" element={<Partners />} /><Route path="/jerseys" element={<JerseyShop />} /><Route path="*" element={<Home />} /></Routes></Suspense></main>{!adminRoute && <Footer />}</>;
 }
 function Eyebrow({ children }: { children: ReactNode }) { return <p className="eyebrow"><span />{children}</p>; }
 function PageIntro({ label, title, detail }: { label: string; title: ReactNode; detail: string }) { return <section className="page-intro"><Eyebrow>{label}</Eyebrow><h1>{title}</h1><p>{detail}</p></section>; }
@@ -105,7 +115,7 @@ function TrophyRoom() {
   }, [storyOpen]);
   return <div className="trophy-page">
     <section className="trophy-heading"><div><Eyebrow>THE ESPORTS AWARDS · 2022—2025</Eyebrow><h1>Four years.<br /><span>One wall.</span></h1></div><p>Every trophy here started as a scrim, a late night and a team that believed. Choose one on the shelves.</p><strong className="trophy-run">4× <small>CONTENT GROUP<br />OF THE YEAR</small></strong></section>
-    <section className="trophy-immersive" aria-label="Interactive S8UL trophy wall"><Suspense fallback={<RocketLoader/>}><TrophyStage awards={signatureAwards} selected={selected} onSelect={(index) => { setSelected(index); setStoryOpen(true); }} /></Suspense><div className="trophy-caption"><span>S8UL · ESPORTS AWARDS</span><strong>THE FOUR-TIME RUN</strong></div><aside className="trophy-selected" aria-live="polite"><div className="trophy-story-meta"><span>ESPORTS AWARDS · {current.title}</span><strong>{current.year}</strong></div><h2>{current.subtitle}</h2><button className="award-source story-read-button" onClick={() => setStoryOpen(true)}>Read the {current.year} story <ArrowUpRight size={13} /></button></aside><div className="trophy-wall-controls" aria-label="Select award year">{signatureAwards.map((award, index) => <button key={award.year} className={selected === index ? 'trophy-year-active' : ''} aria-pressed={selected === index} onClick={() => setSelected(index)}>{award.year}</button>)}</div></section>
+    <section className="trophy-immersive" aria-label="Interactive S8UL trophy wall"><Suspense fallback={<SkeletonLoader compact />}><TrophyStage awards={signatureAwards} selected={selected} onSelect={(index) => { setSelected(index); setStoryOpen(true); }} /></Suspense><div className="trophy-caption"><span>S8UL · ESPORTS AWARDS</span><strong>THE FOUR-TIME RUN</strong></div><aside className="trophy-selected" aria-live="polite"><div className="trophy-story-meta"><span>ESPORTS AWARDS · {current.title}</span><strong>{current.year}</strong></div><h2>{current.subtitle}</h2><button className="award-source story-read-button" onClick={() => setStoryOpen(true)}>Read the {current.year} story <ArrowUpRight size={13} /></button></aside><div className="trophy-wall-controls" aria-label="Select award year">{signatureAwards.map((award, index) => <button key={award.year} className={selected === index ? 'trophy-year-active' : ''} aria-pressed={selected === index} onClick={() => setSelected(index)}>{award.year}</button>)}</div></section>
     <dialog ref={storyDialog} className="award-story-dialog" onClose={() => setStoryOpen(false)} onClick={e => { if (e.target === storyDialog.current) setStoryOpen(false); }}>
       <div className="award-story-content"><button className="award-story-close" aria-label="Close story" onClick={() => setStoryOpen(false)}>×</button>
         <Eyebrow>ESPORTS AWARDS · {current.year}</Eyebrow><h2>{current.subtitle}</h2><p>{current.story}</p>
