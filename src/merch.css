@@ -1,0 +1,75 @@
+.merch { background: white; color: #111b29; }
+.merch > p { padding: 12vh 7vw; margin: 0; text-align: center; }
+.kit {
+  display: grid;
+  grid-template-columns: 50% 1fr;
+  align-items: center;
+  gap: 5%;
+  padding: clamp(28px,5vh,70px) 7vw;
+  max-width: 1600px;
+  margin: auto;
+  border-bottom: 1px solid #dae2eb;
+}
+.kit-gallery { display: grid; justify-items: center; gap: 12px; min-width: 0; }
+.kit button { border: none; background: transparent; cursor: pointer; padding: 0; }
+.kit-photo { width: 100%; position: relative; cursor: zoom-in !important; }
+.kit-photo img { display: block; width: 100%; height: clamp(360px,70svh,820px); object-fit: contain; }
+.kit-photo svg,.kit dialog button {
+  position: absolute; top: 12px; right: 8px; padding: 10px;
+  background: #f1f5fa; border-radius: 50%; width: 44px; height: 44px; color: #152233;
+}
+.kit dialog { padding: 0; border: none; max-width: 96vw; max-height: 96svh; cursor: zoom-out; }
+.kit dialog::backdrop { background: #020c1bd9; }
+.kit dialog img { display: block; max-width: 94vw; height: 92svh; object-fit: contain; }
+.kit-views { display: flex; background: #edf2f7; padding: 4px; border-radius: 40px; }
+.kit-views button { font-size: 14px; font-weight: 700; width: 90px; height: 42px; border-radius: 32px; }
+.kit-views [aria-pressed=true] { background: #122239; color: white; }
+.kit-info { min-width: 0; }
+.kit-info small,#kit-film > span:first-child { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.kit-info h2,#kit-film b {
+  display: block; margin: .22em 0 .36em; text-transform: uppercase;
+  font: 700 clamp(46px,6.6vw,108px)/1.02 var(--display);
+  letter-spacing: -.045em; overflow-wrap: anywhere;
+}
+.kit-info em { color: var(--blue); font-style: normal; }
+.kit-info strong { display: block; font-size: 26px; margin-bottom: 24px; }
+.merch a,.kit .kit-watch,#kit-film span { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; min-height: 44px; }
+.merch .kit-info a.kit-buy {
+  background: var(--blue); color: white; justify-content: space-between;
+  width: min(100%,410px); padding: 18px 25px; border-radius: 40px;
+}
+.kit-info p { color: #526171; max-width: 40ch; font-size: 14px; line-height: 1.6; margin: 14px 0 24px; }
+.merch a:hover { text-decoration: underline; text-underline-offset: 5px; }
+#kit-film {
+  scroll-margin-top: 84px;
+  background: #030911;
+}
+.kit-player {
+  width: min(100%, max(356px, (100svh - 150px) * 16 / 9));
+  margin: auto;
+  padding-block: 4px;
+}
+.kit-close {
+  display: grid; place-items: center; margin: 0 4px 4px auto;
+  width: 44px; height: 44px; border-radius: 50%; cursor: pointer;
+  border: 1px solid #ffffff52; color: white; background: #172435;
+}
+.kit-close:is(:hover,:focus-visible) { background: white; color: #111b29; }
+#kit-film iframe {
+  display: block; border: 0; width: 100%;
+  aspect-ratio: 16 / 9; min-height: 200px;
+}
+.kit-watch:hover,.kit-poster:hover span:last-child { text-decoration: underline; }
+.kit-poster {
+  cursor: pointer; text-align: left; border: 0; width: 100%; display: block; color: white; padding: 6vw 7vw;
+  background: linear-gradient(90deg,#020c1bed,transparent 62%),url('./jersey-film.jpg') 50% 47% / cover;
+}
+#kit-film b { font-size: clamp(44px,5vw,90px); }
+.kit-links { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 32px 7vw; }
+@media (max-width: 760px) {
+  .kit { grid-template-columns: minmax(0,1fr); gap: 28px; padding: 18px 6vw 40px; }
+  .kit-photo img { height: clamp(290px,44svh,510px); }
+  .kit-info h2 { font-size: min(12vw,76px); }
+  .kit-poster { padding: 44px 6vw; background-position: 35% center; }
+  #kit-film b { font-size: 9vw; text-shadow: 0 2px 10px #001126; }
+}

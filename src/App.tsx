@@ -7,7 +7,7 @@ import { siteCopy } from './siteCopy';
 import { signatureAwards } from './signatureAwards';
 import AdminDashboard from './AdminDashboard';
 import Teams from './Teams';
-import heroRocket from '../img/rocket-hero.webp';
+import HomeLaunch from './HomeLaunch';
 import logo from '../img/s8ul-mascot-logo.webp';
 import eightBit from '../img/8bit-logo.png';
 import awardImage from '../img/esports-award-reference.png';
@@ -15,9 +15,9 @@ import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowDownRight, ArrowRight, ArrowUpRight, Menu, X } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Instagram, Youtube, Menu, X } from 'lucide-react';
 import archive from './data/archive.json';
-const Story = lazy(() => import('./story/Story'));
+const Story = lazy(() => import('./chronicle/Chronicle'));
 function SkeletonLoader({ compact = false }: { compact?: boolean }) {
   return <div className={compact ? 'skeleton-compact' : 'skeleton-page'} role="status" aria-label="Loading">
     {compact ? <div aria-hidden="true" style={{ display: 'contents' }}>
@@ -34,7 +34,7 @@ const TrophyStage = lazy(() => import('./TrophyStage'));
 type Creator = { name: string; role?: string; game?: string; image?: string; links?: { label: string; url: string }[] };
 type Owner = { name: string; role: string; archetype?: string; joined?: string; note?: string; story?: string; image?: string; links?: { label: string; url: string }[] };
 const data = archive as { tagline: string; highlights: { value: string; label: string; note: string }[]; story: { lead: string; merger: { badge: string; name: string; subtitle: string; desc: string }[]; chapters: { num: string; title: string; text: string }[] }; timeline: { year: string; title: string; text: string; tag?: string }[]; owners: Owner[]; creators: Creator[] };
-const navItems = [['/', 'Home'], ['/story', 'The story'], ['/trophies', 'Trophy room'], ['/teams', 'Teams'], ['/creators', 'Creators'], ['/live', 'S8UL Live'], ['/founders', 'Founders'], ['/partners', 'Partner with us'], ['/jerseys', 'Jerseys']];
+const navItems = [['/', 'Home'], ['/story', 'The story'], ['/trophies', 'Trophy room'], ['/teams', 'Teams'], ['/creators', 'Creators'], ['/live', 'S8UL Live'], ['/founders', 'Founders'], ['/partners', 'Partner with us'], ['/merchandise', 'Merchandise']];
 const founderPhotos: Record<string,string> = Object.fromEntries(['thug','mortal','goldy','sumit'].map(name => ["assets/img/"+name+".jpg", "/img/founders/"+name+".webp"]));
 const imagePath = (path?: string) => path ? founderPhotos[path] || (/^https?:\/\//i.test(path) ? path : (path.startsWith('/') ? path : `/${path.replace(/^\/?(public\/|assets\/)/, '')}`)) : '';
 
@@ -43,12 +43,12 @@ function Header() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
   useEffect(() => setOpen(false), [location.pathname]);
-  return <header className="header"><div className="header-inner"><Brand /><nav className={`nav ${open ? 'nav-open' : ''}`} aria-label="Main navigation">{navItems.map(([to, label]) => <NavLink key={to} to={to} end={to === '/'} className={({ isActive }) => `nav-link ${isActive ? 'nav-active' : ''}`}><span className="nav-roll"><span>{label}</span><span aria-hidden="true">{label}</span></span></NavLink>)}</nav><Link className="header-note" to="/trophies"><span>4×</span> Content Group of the Year <ArrowUpRight size={13} /></Link><button className="menu-toggle" aria-label={open ? 'Close navigation' : 'Open navigation'} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button></div></header>;
+  return <header className="header"><div className="header-inner"><Brand /><nav className={`nav ${open ? 'nav-open' : ''}`} aria-label="Main navigation">{navItems.map(([to, label]) => <NavLink key={to} to={to} end={to === '/'} className={({ isActive }) => `nav-link ${isActive ? 'nav-active' : ''}`}><span className="nav-roll"><span>{label}</span><span aria-hidden="true">{label}</span></span></NavLink>)}</nav><div className="header-socials" aria-label="Official S8UL social channels"><a href="https://www.youtube.com/@S8ULGG" target="_blank" rel="noreferrer" aria-label="S8UL on YouTube"><Youtube size={18}/><span>YouTube</span></a><a href="https://www.instagram.com/s8ul.esports/" target="_blank" rel="noreferrer" aria-label="S8UL on Instagram"><Instagram size={18}/><span>Instagram</span></a></div><button className="menu-toggle" aria-label={open ? 'Close navigation' : 'Open navigation'} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button></div></header>;
 }
-function Footer() { const footerRef = useRef<HTMLElement>(null); const frame = useRef(0); const moveGlow = (event: React.PointerEvent<HTMLElement>) => { const footer = footerRef.current; if (!footer) return; const box = footer.getBoundingClientRect(); const x = event.clientX - box.left; const y = event.clientY - box.top; if (frame.current) cancelAnimationFrame(frame.current); frame.current = requestAnimationFrame(() => { footer.style.setProperty('--glow-x', `${x}px`); footer.style.setProperty('--glow-y', `${y}px`); frame.current = 0; }); }; return <footer ref={footerRef} className="footer" id="disclaimer" onPointerMove={moveGlow}><div className="footer-panel"><div className="footer-brand-row"><Brand /><span>Teams · Creators · Competition</span><Link to="/partners" className="footer-cta">Partner with us <ArrowUpRight size={16} /></Link></div><div className="footer-link-columns"><div><b>EXPLORE</b><Link to="/story">The story</Link><Link to="/teams">Teams</Link><Link to="/trophies">Trophy room</Link></div><div><b>PEOPLE</b><Link to="/creators">Creators</Link><Link to="/founders">Founders</Link><Link to="/partners">Partner with us</Link></div><div><b>CONNECT</b><a href="mailto:connect@s8ul.gg">Get in touch</a><Link to="/">Back to home</Link></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} · S8UL</span><small>This is a fan-made, unofficial site and is not affiliated with S8UL. Avatars by <a href="https://unavatar.io">Unavatar</a>.</small></div></div><div className="footer-wordmark" aria-hidden="true"><span>S8UL</span><span className="footer-wordmark-fill">S8UL</span></div></footer>; }
+function Footer() { const footerRef = useRef<HTMLElement>(null); const frame = useRef(0); const moveGlow = (event: React.PointerEvent<HTMLElement>) => { const footer = footerRef.current; if (!footer) return; const box = footer.getBoundingClientRect(); const x = event.clientX - box.left; const y = event.clientY - box.top; if (frame.current) cancelAnimationFrame(frame.current); frame.current = requestAnimationFrame(() => { footer.style.setProperty('--glow-x', `${x}px`); footer.style.setProperty('--glow-y', `${y}px`); frame.current = 0; }); }; return <footer ref={footerRef} className="footer" id="disclaimer" onPointerMove={moveGlow}><div className="footer-panel"><div className="footer-brand-row"><Brand /><span>Teams · Creators · Competition</span><Link to="/partners" className="footer-cta">Partner with us <ArrowUpRight size={16} /></Link></div><div className="footer-link-columns"><div><b>EXPLORE</b><Link to="/story">The story</Link><Link to="/teams">Teams</Link><Link to="/trophies">Trophy room</Link></div><div><b>PEOPLE</b><Link to="/creators">Creators</Link><Link to="/founders">Founders</Link><Link to="/partners">Partner with us</Link></div><div><b>CONNECT</b><a href="mailto:connect@s8ul.gg">Get in touch</a><Link to="/">Back to home</Link></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} · S8UL</span><small>This is a fan-made, unofficial site and is not affiliated with S8UL.</small></div></div><div className="footer-wordmark" aria-hidden="true"><span>S8UL</span><span className="footer-wordmark-fill">S8UL</span></div></footer>; }
 function Layout() {
   const location = useLocation();
-  useEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }); document.title = ({ '/': 'Home', '/story': 'The story', '/trophies': 'Trophy room', '/teams': 'Teams', '/creators': 'Creators', '/live': 'S8UL Live', '/founders': 'Founders', '/partners': 'Partner with us', '/jerseys': 'Jersey shop' } as Record<string, string>)[location.pathname] || 'S8UL'; }, [location.pathname]);
+  useEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }); document.title = ({ '/': 'Home', '/story': 'The story', '/trophies': 'Trophy room', '/teams': 'Teams', '/creators': 'Creators', '/live': 'S8UL Live', '/founders': 'Founders', '/partners': 'Partner with us', '/merchandise': 'Merchandise' } as Record<string, string>)[location.pathname] || 'S8UL'; }, [location.pathname]);
   useEffect(() => {
     let observer: IntersectionObserver | undefined;
     const timer = window.setTimeout(() => {
@@ -71,37 +71,57 @@ function Layout() {
     return () => { window.clearTimeout(timer); observer?.disconnect(); };
   }, [location.pathname]);
   const adminRoute = location.pathname.startsWith('/admin');
-  return <>{!adminRoute && <Header />}<main><Suspense fallback={<SkeletonLoader/>}><Routes><Route path="/" element={<Home />} /><Route path="/story" element={<Story />} /><Route path="/trophies" element={<TrophyRoom />} /><Route path="/teams" element={<Teams />} /><Route path="/admin" element={<AdminDashboard />} /><Route path="/admin/pictures" element={<Teams admin />} /><Route path="/creators" element={<Creators />} /><Route path="/live" element={<S8ulLivePage />} /><Route path="/founders" element={<Founders />} /><Route path="/partners" element={<Partners />} /><Route path="/jerseys" element={<JerseyShop />} /><Route path="*" element={<Home />} /></Routes></Suspense></main>{!adminRoute && <Footer />}</>;
+  return <>{!adminRoute && <Header />}<main><Suspense fallback={<SkeletonLoader/>}><Routes><Route path="/" element={<Home />} /><Route path="/story" element={<Story />} /><Route path="/trophies" element={<TrophyRoom />} /><Route path="/teams" element={<Teams />} /><Route path="/admin" element={<AdminDashboard />} /><Route path="/admin/pictures" element={<Teams admin />} /><Route path="/creators" element={<Creators />} /><Route path="/live" element={<S8ulLivePage />} /><Route path="/founders" element={<Founders />} /><Route path="/partners" element={<Partners />} /><Route path="/merchandise" element={<JerseyShop />} /><Route path="*" element={<Home />} /></Routes></Suspense></main>{!adminRoute && <Footer />}</>;
 }
 function Eyebrow({ children }: { children: ReactNode }) { return <p className="eyebrow"><span />{children}</p>; }
 function PageIntro({ label, title, detail }: { label: string; title: ReactNode; detail: string }) { return <section className="page-intro"><Eyebrow>{label}</Eyebrow><h1>{title}</h1><p>{detail}</p></section>; }
 function Home() {
-  return <>
-    <section className="hero-launch">
-      <div className="hero-launch-copy">
-        <h1 className="hero-minimal"><span className="hero-word">S8UL</span></h1>
-        <p className="hero-subheading">{siteCopy.home.introduction}</p>
-        <div className="hero-actions"><Link to="/teams" className="button button-gold">Meet the teams <ArrowRight size={17} /></Link><Link to="/story" className="text-link">How it started <ArrowDownRight size={18} /></Link></div>
-        <div className="hero-tag-row">
-          <span><span className="hero-star">★</span> EST. 2020</span><i />
-          <span><span className="hero-star">★</span> MUMBAI, IN</span><i />
-          <span><span className="hero-star">★</span> 4× CONTENT GROUP OF THE YEAR</span><i />
-          <span><span className="hero-star">★</span> MULTI-TITLE ESPORTS</span>
-        </div>
-      </div>
-      <div className="hero-launch-stage" aria-label="S8UL rocket mascot launching forward">
-        <div className="rocket-halo" /><div className="rocket-orbit rocket-orbit-one" /><div className="rocket-orbit rocket-orbit-two" />
-        <span className="rocket-particle rocket-particle-one" /><span className="rocket-particle rocket-particle-two" /><span className="rocket-particle rocket-particle-three" />
-        <img className="rocket-mascot" src={heroRocket} fetchPriority="high" alt="S8UL rocket mascot flying with a fiery trail" />
-      </div>
-      <a className="hero-scroll-label" href="#home-proof"><span />MORE BELOW</a>
-    </section>
+  const medal = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const element = medal.current!;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    let frame = 0;
+    let x = 0, y = 0;
+    function reset() {
+      cancelAnimationFrame(frame);
+      frame = 0;
+      element.style.removeProperty('--trophy-ry');
+      element.style.removeProperty('--trophy-rx');
+    }
+    function draw() {
+      frame = 0;
+      const box = element.getBoundingClientRect();
+      if (box.bottom < 0 || box.top > window.innerHeight) return;
+      const dx = x - (box.left + box.width / 2);
+      const dy = y - (box.top + box.height / 2);
+      const distance = Math.max(260, Math.hypot(dx, dy));
+      element.style.setProperty('--trophy-ry', 15 * dx / distance + 'deg');
+      element.style.setProperty('--trophy-rx', -15 * dy / distance + 'deg');
+    }
+    function track(event: PointerEvent) {
+      if (event.pointerType !== 'mouse' || reduced.matches) return;
+      x = event.clientX;
+      y = event.clientY;
+      if (!frame) frame = requestAnimationFrame(draw);
+    }
+    window.addEventListener('pointermove', track, { passive: true });
+    document.documentElement.addEventListener('pointerleave', reset);
+    reduced.addEventListener('change', reset);
+    return () => {
+      reset();
+      window.removeEventListener('pointermove', track);
+      document.documentElement.removeEventListener('pointerleave', reset);
+      reduced.removeEventListener('change', reset);
+    };
+  }, []);
+  return <div className="home-film">
+    <HomeLaunch />
     <HomeVideos />
     <section className="home-strip"><div className="strip-label">S8UL at a glance</div><div className="strip-items">{data.highlights.slice(0, 3).map((item) => <div className="strip-item" key={item.label}><strong>{item.value}</strong><span>{item.label}</span></div>)}</div><Link to="/story" className="circle-link" aria-label="Explore the story"><ArrowUpRight size={22} /></Link></section>
     <section className="home-origin section-wrap" id="home-proof"><div className="home-origin-heading"><div><Eyebrow>THE SHORT VERSION</Eyebrow><h2>Two teams.<br /><span>A lot of people.</span></h2></div><p>Team SouL had its players and its fans. 8Bit had its creators and its own close-knit crew. In 2020, they brought it all together.</p></div><div className="home-origin-grid"><article className="home-origin-card"><span className="home-origin-number">TEAM</span><img className="home-origin-logo" src="/img/team-soul-logo.png" alt="Team SouL logo" /><h3>Team SouL</h3><p>A competitive team with a fanbase that always made itself heard.</p><span className="home-origin-mark">S</span></article><article className="home-origin-card"><span className="home-origin-number">CREW</span><img className="home-origin-logo" src={eightBit} loading="lazy" alt="8Bit" /><h3>8Bit</h3><p>Creators, players and the people helping them find their feet.</p><span className="home-origin-mark">8</span></article><article className="home-origin-card home-origin-final"><span className="home-origin-number">TOGETHER</span><img className="home-origin-logo home-origin-logo-s8ul" src={logo} alt="S8UL" /><h3>S8UL</h3><p>Both sides, under one name. The community came with them.</p><Link to="/story" aria-label="Read the S8UL origin story"><ArrowUpRight size={21} /></Link></article></div></section>
-    <section className="home-feature"><div className="feature-copy"><Eyebrow>2022 · 2023 · 2024 · 2025</Eyebrow><h2>Four years<br />in a row.</h2><p>The Esports Awards named S8UL Content Group of the Year four years running.</p><Link to="/trophies" className="button button-outline">See the trophies <ArrowRight size={16} /></Link></div><div className="feature-medal"><div className="feature-ring"><img className="feature-award-img" src={awardImage} loading="lazy" alt="Esports Awards trophy" /></div><span>2022 · 2023 · 2024 · 2025</span></div></section>
+    <section className="home-feature"><div className="feature-copy"><h2>Four years<br />in a row.</h2><p>The Esports Awards named S8UL Content Group of the Year four years running.</p><Link to="/trophies" className="button button-outline">See the trophies <ArrowRight size={16} /></Link></div><div className="feature-medal" ref={medal}><div className="feature-ring"><img className="feature-award-img" src={awardImage} loading="lazy" alt="Esports Awards trophy" /></div></div></section>
     <section className="home-links section-wrap"><div className="section-heading"><div><Eyebrow>TAKE A LOOK AROUND</Eyebrow><h2>Find your<br /><span>corner.</span></h2></div><p>Here’s a little more about the teams, creators and people who make up S8UL.</p></div><div className="home-route-grid">{[['/story','01','The story','How SouL and 8Bit came together.'],['/teams','02','Teams','The games and lineups.'],['/creators','03','Creators','The people behind the streams.'],['/founders','04','Founders','Meet the people who started it.']].map(([to,num,title,desc]) => <Link to={to} className="home-route-card" key={to}><span>{num} <ArrowUpRight size={16} /></span><strong>{title}</strong><small>{desc}</small></Link>)}</div></section>
-  </>;
+  </div>;
 }
 function TrophyRoom() {
   const [selected, setSelected] = useState(0);

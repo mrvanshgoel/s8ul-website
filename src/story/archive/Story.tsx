@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, LayoutGroup, MotionConfig, motion } from 'motion/react';
 import { ArrowUpRight, Plus, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { moments } from './photos';
+import { moments } from '../photos';
 import PhotoRoom from './PhotoRoom';
 import './story.css';
 

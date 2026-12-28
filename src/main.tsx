@@ -8,6 +8,7 @@ import './admin.css';
 import './live-now.css';
 import './award-stories.css';
 import './mobile.css';
+import './home-film.css';
 import { loadContent } from './contentStore';
 
 void loadContent().finally(() => createRoot(document.getElementById('root')!).render(
