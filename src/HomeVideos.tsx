@@ -33,7 +33,7 @@ export default function HomeVideos() {
         </div>
       </a>;
     })}</div> : <p className="home-videos-status" role="status">
-      {state === 'loading' ? 'Loading the latest uploads…' : 'Latest uploads are temporarily unavailable. Visit the channel to see its videos.'}
+      {state === 'loading' ? 'Loading the latest uploads…' : state === 'ready' ? 'No full-length S8UL videos are available right now.' : 'Latest uploads are temporarily unavailable. Visit the channel to see its videos.'}
     </p>}
   </section>;
 }
