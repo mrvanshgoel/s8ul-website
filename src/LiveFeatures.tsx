@@ -55,7 +55,7 @@ export function JerseyShop() {
   const jerseys = Array.isArray(data?.jerseys) ? data.jerseys.filter(j => j && typeof j.name === 'string') : [];
   const price = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', maximumFractionDigits: 0 });
   return <div className="inner-page jersey-shop">
-    <section className="page-intro"><p className="eyebrow"><span />S8UL MERCH</p><h1>Jersey <span>shop.</span></h1><p>Explore S8UL jerseys and visit the official store to buy.</p></section>
+    <section className="page-intro"><p className="eyebrow"><span />S8UL MERCH</p><h1>Jersey <span>shop.</span></h1><p>Explore S8UL &amp; iQOO SouL jerseys and visit the official store to buy.</p></section>
     {state === 'loading' && <p role="status">Loading jerseys…</p>}
     {state === 'error' && <p role="status">The jersey shop is temporarily unavailable. Please try again later.</p>}
     {state === 'ready' && !jerseys.length && <p>No jerseys are listed right now.</p>}
