@@ -35,7 +35,10 @@ function Picture({ src, name, kind }: { src: string; name: string; kind: 'player
   const [failed, setFailed] = useState(false);
   useEffect(() => setFailed(false), [src]);
   return <div className={'team-picture team-picture-' + kind}>
-    {src && !failed ? <img src={src} alt={name} onError={() => setFailed(true)} /> :
+    {src && !failed ? <>
+      {kind === 'result' && <img className="award-backdrop" src={src} alt="" aria-hidden="true" />}
+      <img className="picture-foreground" src={src} alt={name} onError={() => setFailed(true)} />
+    </> :
       kind === 'player' ? <span aria-hidden="true">{name.slice(0, 2).toUpperCase()}</span> :
         <div className="award-art-fallback" aria-label={'Achievement artwork unavailable for ' + name}>
           <img src="/img/team-soul-logo.png" alt="" />
@@ -181,7 +184,7 @@ export default function Teams({ admin = false }: { admin?: boolean }) {
           {!!firstPlaces.length && <button aria-pressed={tab === 'results'} onClick={() => setTab('results')}>Achievements</button>}
         </div>
         {error && <p role="alert">{error}</p>}
-        <div className="explorer-grid">
+        <div className={'explorer-grid' + (tab === 'results' ? ' achievement-grid' : '')}>
           {tab === 'roster' ? (current.roster || []).map((player, i) => {
             const key = `p-${exploring}-${i}`;
             return <article className="explorer-card" key={key}>
