@@ -2,6 +2,7 @@ import { MongoClient } from 'mongodb';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { randomBytes, timingSafeEqual, createHash } from 'node:crypto';
 import archive from '../src/data/archive.json';
+import { serveChannelVideos } from './channelVideos';
 
 let connection: Promise<MongoClient> | undefined;
 export function pictureApi(uri: string, dbName: string, adminPassword: string, liveConfig?: { baseUrl: string; token: string }) {
@@ -19,6 +20,11 @@ export function pictureApi(uri: string, dbName: string, adminPassword: string, l
   }
   return async (req: IncomingMessage, res: ServerResponse, next: () => void) => {
     const path = req.url?.split('?')[0];
+    if (path === '/api/s8ul-videos') {
+      if (req.method !== 'GET') { res.statusCode = 405; res.end('{}'); return; }
+      await serveChannelVideos(res, liveConfig?.baseUrl || 'http://127.0.0.1:8081');
+      return;
+    }
     if (path === '/api/live' || path === '/api/jerseys') {
       res.setHeader('Content-Type', 'application/json');
       res.setHeader('Cache-Control', 'no-store');

@@ -1,5 +1,6 @@
 import { S8ulLivePage } from './LiveNow';
 import { ChannelBadges, StreamDetails, JerseyShop } from './LiveFeatures';
+import HomeVideos from './HomeVideos';
 import { groupChannels, safeUrl, usePublicApi } from './liveApi';
 import type { LiveChannel } from './liveApi';
 import { siteCopy } from './siteCopy';
@@ -85,6 +86,7 @@ function Home() {
       </div>
       <a className="hero-scroll-label" href="#home-proof"><span />MORE BELOW</a>
     </section>
+    <HomeVideos />
     <section className="home-strip"><div className="strip-label">S8UL at a glance</div><div className="strip-items">{data.highlights.slice(0, 3).map((item) => <div className="strip-item" key={item.label}><strong>{item.value}</strong><span>{item.label}</span></div>)}</div><Link to="/story" className="circle-link" aria-label="Explore the story"><ArrowUpRight size={22} /></Link></section>
     <section className="home-origin section-wrap" id="home-proof"><div className="home-origin-heading"><div><Eyebrow>THE SHORT VERSION</Eyebrow><h2>Two teams.<br /><span>A lot of people.</span></h2></div><p>Team SouL had its players and its fans. 8Bit had its creators and its own close-knit crew. In 2020, they brought it all together.</p></div><div className="home-origin-grid"><article className="home-origin-card"><span className="home-origin-number">TEAM</span><h3>Team SouL</h3><p>A competitive team with a fanbase that always made itself heard.</p><span className="home-origin-mark">S</span></article><article className="home-origin-card"><span className="home-origin-number">CREW</span><img className="home-origin-logo" src={eightBit} loading="lazy" alt="8Bit" /><h3>8Bit</h3><p>Creators, players and the people helping them find their feet.</p><span className="home-origin-mark">8</span></article><article className="home-origin-card home-origin-final"><span className="home-origin-number">TOGETHER</span><img className="home-origin-logo home-origin-logo-s8ul" src={logo} alt="S8UL" /><h3>S8UL</h3><p>Both sides, under one name. The community came with them.</p><Link to="/story" aria-label="Read the S8UL origin story"><ArrowUpRight size={21} /></Link></article></div></section>
     <section className="home-feature"><div className="feature-copy"><Eyebrow>2022 · 2023 · 2024 · 2025</Eyebrow><h2>Four years<br />in a row.</h2><p>The Esports Awards named S8UL Content Group of the Year four years running.</p><Link to="/trophies" className="button button-outline">See the trophies <ArrowRight size={16} /></Link></div><div className="feature-medal"><div className="feature-ring"><img className="feature-award-img" src={awardImage} loading="lazy" alt="Esports Awards trophy" /></div><span>2022 · 2023 · 2024 · 2025</span></div></section>
