@@ -2,10 +2,9 @@ import { MongoClient } from 'mongodb';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { randomBytes, timingSafeEqual, createHash } from 'node:crypto';
 import archive from '../src/data/archive.json';
-import { serveChannelVideos } from './channelVideos';
 
 let connection: Promise<MongoClient> | undefined;
-export function pictureApi(uri: string, dbName: string, adminPassword: string, liveConfig?: { baseUrl: string; token: string }) {
+export function pictureApi(uri: string, dbName: string, adminPassword: string, liveConfig?: { baseUrl: string; publicBaseUrl?: string; token: string }) {
   const sessions = new Map<string, number>();
   const digest = (value: string) => createHash('sha256').update(value).digest();
   const authenticated = (req: IncomingMessage) => {
@@ -20,17 +19,12 @@ export function pictureApi(uri: string, dbName: string, adminPassword: string, l
   }
   return async (req: IncomingMessage, res: ServerResponse, next: () => void) => {
     const path = req.url?.split('?')[0];
-    if (path === '/api/s8ul-videos') {
-      if (req.method !== 'GET') { res.statusCode = 405; res.end('{}'); return; }
-      await serveChannelVideos(res, liveConfig?.baseUrl || 'http://127.0.0.1:8081');
-      return;
-    }
-    if (path === '/api/live' || path === '/api/jerseys') {
+    if (path === '/api/live' || path === '/api/jerseys' || path === '/api/s8ul-videos') {
       res.setHeader('Content-Type', 'application/json');
       res.setHeader('Cache-Control', 'no-store');
       if (req.method !== 'GET') { res.statusCode = 405; res.end('{}'); return; }
       try {
-        const base = (liveConfig?.baseUrl || 'http://127.0.0.1:8081').replace(/\/+$/, '');
+        const base = (liveConfig?.publicBaseUrl || liveConfig?.baseUrl || 'https://s8ul-website-backend.vercel.app').replace(/\/+$/, '');
         const response = await fetch(base + path, { signal: AbortSignal.timeout(25000) });
         if (!response.ok) throw new Error('Upstream unavailable');
         res.end(JSON.stringify(await response.json()));

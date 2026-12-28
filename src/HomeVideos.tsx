@@ -1,34 +1,35 @@
 import { ArrowUpRight, Play } from 'lucide-react';
-import { usePublicApi } from './liveApi';
+import { fullLengthVideos, safeUrl, usePublicApi, videoDate, videoDuration } from './liveApi';
+import type { S8ulVideo } from './liveApi';
 import './home-videos.css';
 
-type Video = { videoId: string; title: string; publishedAt?: string };
 const channel = 'https://www.youtube.com/@S8ULGG';
 
 export default function HomeVideos() {
-  const { data, state } = usePublicApi<{ videos: Video[] }>('/api/s8ul-videos', 300000);
-  const videos = Array.isArray(data?.videos) ? data.videos.filter(v =>
-    v && /^[\w-]{11}$/.test(v.videoId) && typeof v.title === 'string').slice(0, 6) : [];
+  const { data, state } = usePublicApi<{ videos: S8ulVideo[] }>('/api/s8ul-videos', 300000);
+  const videos = Array.isArray(data?.videos) ? fullLengthVideos(data.videos) : [];
   return <section className="home-videos section-wrap" aria-labelledby="home-videos-heading">
     <div className="home-videos-heading">
       <div>
         <p className="eyebrow"><span /> S8UL ON YOUTUBE</p>
-        <h2 id="home-videos-heading">Latest <span>videos.</span></h2>
+        <h2 id="home-videos-heading">Latest S8UL <span>videos.</span></h2>
       </div>
       <a className="home-videos-channel" href={channel} target="_blank" rel="noopener noreferrer">
-        Visit channel <ArrowUpRight size={17} />
+        View All Videos <ArrowUpRight size={17} />
       </a>
     </div>
+    {state === 'error' && !!videos.length && <p role="status">Showing the last loaded videos. Refresh will retry automatically.</p>}
     {videos.length ? <div className="home-videos-grid">{videos.map(video => {
-      const date = video.publishedAt ? new Date(video.publishedAt) : null;
+      const date = videoDate(video.publishedAt);
       return <a className="home-video-card" key={video.videoId}
         href={'https://www.youtube.com/watch?v=' + video.videoId} target="_blank" rel="noopener noreferrer">
         <div className="home-video-thumbnail">
-          <img src={'https://i.ytimg.com/vi/' + video.videoId + '/hqdefault.jpg'} alt="" loading="lazy" />
+          <img src={safeUrl(video.thumbnail) || 'https://i.ytimg.com/vi/' + video.videoId + '/hqdefault.jpg'} alt="" loading="lazy" />
+          <time className="video-duration">{videoDuration(video.durationSeconds)}</time>
           <span><Play size={18} fill="currentColor" /></span>
         </div>
         <div className="home-video-copy">
-          <small>S8UL · YouTube{date && !Number.isNaN(date.getTime()) ? ' · ' + date.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : ''}</small>
+          <small>S8UL · YouTube{date ? ' · ' + date : ''}</small>
           <h3>{video.title}</h3>
         </div>
       </a>;
