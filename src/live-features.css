@@ -1,0 +1,51 @@
+.channel-badges { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.channel-badges span { font-size: 10px; font-weight: 700; padding: 4px 8px; border-radius: 12px; }
+.platform-badge { background: #e4eaf0; color: #354958; }
+.channel-badges .live-badge { color: #11643a; background: #d3f4e1; }
+.channel-badges .offline-badge { color: #546574; background: #e7ebef; }
+.live-directory { margin: 20px 0; padding: 16px 20px; border: 1px solid #c5d2dc; border-radius: 16px; background: #f8fafc; color: #263c4a; }
+.live-directory h2 { font: 600 24px var(--display); margin: 0 0 8px; }
+.live-directory p { font-size: 13px; margin: 0; }
+.live-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.live-list button, .stream-detail a, .jersey-card a { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #abc0cd; border-radius: 20px; padding: 8px 12px; background: white; color: #24516b; cursor: pointer; }
+.fan-card .channel-badges { margin: 8px 12px 0; }
+.stream-details { margin-top: 15px; }
+.stream-detail { display: grid; gap: 10px; margin: 12px 0; }
+.stream-detail img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; }
+.stream-detail p { font-size: 12px; }
+.jersey-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px; margin-bottom: 25px; }
+.jersey-card { padding: 16px; border: 1px solid #c5d2dc; border-radius: 18px; background: #f8fafc; color: #203543; }
+.jersey-card img, .jersey-placeholder { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 12px; background: #e8eef2; }
+.jersey-placeholder { display: grid; place-items: center; }
+.jersey-card h2 { font: 600 24px var(--display); }
+.channel-badges .platform-badge { display:inline-flex; align-items:center; gap:4px; }
+.channel-badges .platform-badge.youtube { color:#a52a26; background:#fce7e5; }
+.channel-badges .platform-badge.kick { color:#24643a; background:#def3e4; }
+.channel-badges .platform-badge.instagram { color:#923b70; background:#f9e3ef; }
+.channel-badges .platform-badge,
+.channel-badges .live-badge {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:4px;
+  padding:5px 9px;
+  border-radius:20px;
+  font:700 10px/1.2 'DM Sans',sans-serif;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.channel-badges .platform-badge svg { width:13px; height:13px; flex:none; }
+.channel-badges .platform-badge .instagram-icon {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:14px;
+  height:14px;
+  padding:0;
+  border-radius:4px;
+  color:white;
+  background:linear-gradient(35deg,#ffb600,#f32365 50%,#9b35d5);
+}
+.channel-badges .platform-badge .instagram-icon svg { width:11px; height:11px; }
+.channel-badges a.platform-badge:hover { filter:brightness(.94); }
+.channel-badges a.platform-badge:focus-visible { outline:2px solid #245b83; outline-offset:2px; }

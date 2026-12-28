@@ -1,0 +1,1345 @@
+{
+  "tagline": "Team SouL and 8Bit came together in 2020. S8UL carries both stories forward.",
+  "highlights": [
+    {
+      "value": "2020",
+      "label": "Formed",
+      "note": "Team SouL and 8Bit joined forces"
+    },
+    {
+      "value": "4×",
+      "label": "Content Group of the Year",
+      "note": "2022 · 2023 · 2024 · 2025"
+    },
+    {
+      "value": "2026",
+      "label": "Esports World Cup",
+      "note": "Expansion across many titles"
+    },
+    {
+      "value": "4",
+      "label": "Co-founders",
+      "note": "Including Sumit Sovasaria, since March 2025"
+    }
+  ],
+  "pillars": [
+    {
+      "index": "01",
+      "title": "Competitive Roots",
+      "text": "Born from two fierce Indian esports rivals that shaped the early PUBG Mobile and BGMI era."
+    },
+    {
+      "index": "02",
+      "title": "Content Empire",
+      "text": "Pivoted beyond prize pools to build India's first true creator-driven gaming lifestyle brand."
+    },
+    {
+      "index": "03",
+      "title": "Gaming House Culture",
+      "text": "Brought players and streamers under one roof to produce non-stop daily content for millions."
+    },
+    {
+      "index": "04",
+      "title": "Global Footprint",
+      "text": "Four consecutive Content Group of the Year awards and multi-title expansion on the world stage."
+    }
+  ],
+  "story": {
+    "kicker": "From Rivals to Empire",
+    "headline": "How Team SouL & 8Bit Became S8UL",
+    "lead": "Team SouL brought a celebrated competitive history. 8Bit brought years of work behind players and creators. In 2020, the two joined under one name: S8UL.",
+    "merger": [
+      {
+        "badge": "Before 2020",
+        "name": "Team SouL",
+        "subtitle": "Team SouL",
+        "desc": "Led by Naman \"Mortal\" Mathur, Team SouL built its name in India's PUBG Mobile scene and carried its community into the S8UL story."
+      },
+      {
+        "badge": "Before 2020",
+        "name": "8Bit",
+        "subtitle": "8Bit",
+        "desc": "Animesh \"Thug\" Agarwal and Lokesh \"Goldy\" Jain founded 8Bit, focusing on player development, professional management, and esports operations."
+      },
+      {
+        "badge": "Merged · 2020",
+        "name": "S8UL",
+        "subtitle": "Pronounced \"SouL\"",
+        "desc": "Team SouL and 8Bit merged in 2020. S8UL brought the two organisations together under one name.",
+        "featured": true
+      }
+    ],
+    "chapters": [
+      {
+        "num": "2018",
+        "title": "Team SouL takes shape",
+        "text": "Naman “MortaL” Mathur forms Team SouL, and the squad quickly becomes one of the most followed names in Indian mobile gaming."
+      },
+      {
+        "num": "2019",
+        "title": "A first pair of titles",
+        "text": "Team SouL wins the PUBG Mobile India Series and the PUBG Mobile Club Open India Spring Split."
+      },
+      {
+        "num": "2020",
+        "title": "Two names, one banner",
+        "text": "Team SouL joins forces with 8Bit, led by Animesh “Thug” Agarwal and Lokesh “Goldy” Jain. S8UL brings competition and content under one roof."
+      },
+      {
+        "num": "2021",
+        "title": "Room to make more",
+        "text": "S8UL opens a new Mumbai gaming house, with space for streaming, shared living and content production."
+      },
+      {
+        "num": "2022",
+        "title": "A double milestone",
+        "text": "S8UL wins Content Group of the Year at the Esports Awards. Team SouL also takes the BMPS Season 1 title."
+      },
+      {
+        "num": "2024",
+        "title": "Three in a row",
+        "text": "S8UL becomes the first organisation to win Esports Awards Content Group of the Year three years running."
+      },
+      {
+        "num": "2025",
+        "title": "Four straight",
+        "text": "S8UL wins Content Group of the Year for a fourth consecutive time. Co-founder Thug is named Esports Personality of the Year."
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "year": "2018",
+      "title": "Team SouL is formed",
+      "text": "Naman “MortaL” Mathur forms Team SouL, the competitive team that becomes one of the early names in Indian mobile esports.",
+      "tag": "Team SouL"
+    },
+    {
+      "year": "2019",
+      "title": "Two national titles",
+      "text": "Team SouL wins PUBG Mobile India Series and PUBG Mobile Club Open India Spring Split.",
+      "tag": "Competition"
+    },
+    {
+      "year": "2020",
+      "title": "Team SouL × 8Bit",
+      "text": "The two organisations join forces to form S8UL, bringing competitive history and creator work together.",
+      "tag": "S8UL begins"
+    },
+    {
+      "year": "2021",
+      "title": "A new home for creators",
+      "text": "S8UL opens a Mumbai gaming house with streaming rooms, living space and content studios.",
+      "tag": "The house"
+    },
+    {
+      "year": "2022",
+      "title": "First Esports Awards win",
+      "text": "S8UL wins Content Group of the Year. Team SouL also lifts the BMPS Season 1 trophy.",
+      "tag": "Two milestones"
+    },
+    {
+      "year": "2024",
+      "title": "Three consecutive wins",
+      "text": "A third Content Group of the Year title makes S8UL the first organisation to win the award three years in a row.",
+      "tag": "The streak"
+    },
+    {
+      "year": "2025",
+      "title": "Four straight, and Thug wins",
+      "text": "S8UL earns a fourth consecutive Content Group of the Year award. Animesh “Thug” Agarwal is named Esports Personality of the Year.",
+      "tag": "The Esports Awards"
+    }
+  ],
+  "owners": [
+    {
+      "name": "Animesh \"Thug\" Agarwal",
+      "role": "Co-founder & CEO",
+      "archetype": "The Strategist",
+      "joined": "2020",
+      "note": "Operational mastermind behind S8UL's business scale and global partnerships.",
+      "story": "Animesh \"Thug\" Agarwal co-founded 8Bit and later S8UL. He is listed here as co-founder and CEO, with a focus on the organisation's operations.",
+      "image": "assets/img/thug.jpg",
+      "links": [
+        {
+          "label": "X",
+          "url": ""
+        },
+        {
+          "label": "Instagram",
+          "url": ""
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCV01cEjT9EGakHXILA_uZOQ"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/8bit_thug"
+        }
+      ]
+    },
+    {
+      "name": "Naman \"Mortal\" Mathur",
+      "role": "Co-founder",
+      "archetype": "The Face of Indian Gaming",
+      "joined": "2020",
+      "note": "Legendary esports athlete and the cultural heartbeat of Team SouL and S8UL.",
+      "story": "Naman \"Mortal\" Mathur co-founded Team SouL before the 2020 merger. He is listed here as an S8UL co-founder and is known for Team SouL's PUBG Mobile era.",
+      "image": "assets/img/mortal.jpg",
+      "links": [
+        {
+          "label": "X",
+          "url": ""
+        },
+        {
+          "label": "Instagram",
+          "url": ""
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC7Q7pl0z0MrdayvmAnchlJQ"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/mortal"
+        }
+      ]
+    },
+    {
+      "name": "Lokesh \"Goldy\" Jain",
+      "role": "Co-founder",
+      "archetype": "The Cultivator",
+      "joined": "2020",
+      "note": "Talent scout and guardian of S8UL's signature family-first creator culture.",
+      "story": "Lokesh \"Goldy\" Jain co-founded 8Bit and S8UL. His work has included talent and creator development.",
+      "image": "assets/img/goldy.jpg",
+      "links": [
+        {
+          "label": "X",
+          "url": ""
+        },
+        {
+          "label": "Instagram",
+          "url": ""
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCYRY748zxmc_WNrnB6UzJpg"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/8bit_goldy"
+        }
+      ]
+    },
+    {
+      "name": "Sumit Sovasaria",
+      "role": "Co-founder",
+      "archetype": "The Strategic Evolution",
+      "joined": "March 2025",
+      "note": "Joined the founding team in March 2025 to accelerate global expansion.",
+      "story": "Sumit Sovasaria joined as a co-founder in March 2025, with a focus on international competitive growth.",
+      "image": "assets/img/sumit.jpg",
+      "links": [
+        {
+          "label": "X",
+          "url": ""
+        },
+        {
+          "label": "Instagram",
+          "url": ""
+        },
+        {
+          "label": "LinkedIn",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "creators": [
+    {
+      "name": "Soul Aman",
+      "role": "Aman Jain",
+      "image": "public/img/creators/soul-aman.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/ig_soul_aman",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC8WflNvMem7FJKbeFuw5jFQ"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/soulaman"
+        }
+      ]
+    },
+    {
+      "name": "Amya Bhagat",
+      "role": "Amya Bhagat",
+      "image": "/img/creators/amya-bhagat.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/amyabhagat",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCpThfYzX13SYyK1znEI3bWg"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/amyaplays"
+        }
+      ]
+    },
+    {
+      "name": "Ankkita C",
+      "role": "Ankkita C",
+      "image": "public/img/creators/ankkita-c.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/ankkitac",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCH4YXG1SMJQsbG8T8gK42Lg"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/ankkitac"
+        }
+      ]
+    },
+    {
+      "name": "8bit Binks69",
+      "role": "Mithul Nayak",
+      "image": "public/img/creators/8bit-binks69.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/8bit_binks",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCSQ7hHnWkDMyDBEp-h1Pqbg"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/binks69"
+        }
+      ]
+    },
+    {
+      "name": "Dattarx",
+      "role": "Harvest Dewangan",
+      "image": "public/img/creators/dattarx.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/dattraxgaming",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCJD5R47XWLmJ7nn18T2ZW4w"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/dattraxgg"
+        }
+      ]
+    },
+    {
+      "name": "Gigi",
+      "role": "Gargi",
+      "image": "public/img/creators/gigi.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/gigigonemad",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCHrnXw9FSuW5ysGGy77FvRQ"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/gigigonemad"
+        }
+      ]
+    },
+    {
+      "name": "8bit HeadFlicker",
+      "role": "Arpit Wadhawan",
+      "image": "public/img/creators/8bit-headflicker.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/8bit_headflicker",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC9DsaOmKvy1TJ4jE4DZrj2Q"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/8bitheadflicker"
+        }
+      ]
+    },
+    {
+      "name": "Mr. Jay",
+      "role": "Jayesh Yadav",
+      "image": "public/img/creators/mr-jay.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/ig_mr.jay",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCt4BTs2uosxom2bEhj7_wMg"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/mr_jay"
+        }
+      ]
+    },
+    {
+      "name": "JokerKiHaveli",
+      "role": "Gulrez Khan",
+      "image": "public/img/creators/jokerkihaveli.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/jokerkihaveli",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCXFWPJ2dnOryABAOSoMzbxA"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/jokerkihaveli"
+        }
+      ]
+    },
+    {
+      "name": "JONTY",
+      "role": "Ajay Kumar Banga",
+      "image": "public/img/creators/jonty.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/ab_jonty",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube 1",
+          "url": "https://www.youtube.com/channel/UCc4QoaR4OBA_tQB6qLih4HA"
+        },
+        {
+          "label": "YouTube 2",
+          "url": "https://www.youtube.com/channel/UCzSF7iW2aWojscqWmKvIg4A"
+        },
+        {
+          "label": "YouTube 3",
+          "url": "https://www.youtube.com/channel/UC3HeZV-b8vJSUEnTYwaP2lg"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/jontygamings8ul"
+        }
+      ]
+    },
+    {
+      "name": "K18",
+      "role": "Ketan Patel",
+      "image": "public/img/creators/k18.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/ketan_k18",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCa53p7RNvfUhA2NSXo2J0rg"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/ketan_k18"
+        }
+      ]
+    },
+    {
+      "name": "Krutika Plays",
+      "role": "Krutika Ojha",
+      "image": "public/img/creators/krutika-plays.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/ig.krutika",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC6GIR5W1Bm5Moc3kzKV-nhw"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/krutikaplays"
+        }
+      ]
+    },
+    {
+      "name": "8bit Mafia",
+      "role": "Mukul Anchal",
+      "image": "public/img/creators/8bit-mafia.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/8bitmafia",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC90jA5f1LD7sUdI-3WPCurw"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/8bit_mafia"
+        }
+      ]
+    },
+    {
+      "name": "8bit MAMBA",
+      "role": "Salman Ahmad",
+      "image": "public/img/creators/8bit-mamba.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/ig_mamba",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCPzIOAKAvphrnIfa9wFj69w"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/8bitmamba"
+        }
+      ]
+    },
+    {
+      "name": "Mavi",
+      "role": "Harmandeep Singh",
+      "image": "public/img/creators/mavi.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/mavi.harman",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCNawD-EOzpfjDs5CBs5mBiQ"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/mavi"
+        }
+      ]
+    },
+    {
+      "name": "8bit Beg4Mercy",
+      "role": "Mrinmoy Lahkar",
+      "image": "public/img/creators/8bit-beg4mercy.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/8bit_beg4mercy",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCOjgTuou4IgCyupXtFhB0eQ"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/8bitmercy"
+        }
+      ]
+    },
+    {
+      "name": "Mili Kya Mili",
+      "role": "Saloni Kandalgaonkar",
+      "image": "public/img/creators/mili-kya-mili.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/mili_kya_mili/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCcz2rzroRCKuR0pi6Oj-SbQ"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/milikyamili"
+        }
+      ]
+    },
+    {
+      "name": "Motacore",
+      "role": "Vansh Khandeka",
+      "image": "/img/creators/motacore-youtube.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/motaacore/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCBkGU9m2COinDZVSU7zoa9A"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/motaacores8ul"
+        }
+      ]
+    },
+    {
+      "name": "Pahadi",
+      "role": "Lokesh Karakoti",
+      "image": "public/img/creators/pahadi.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/pahadigaming",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC27cAjoHJBraU2uOd8e5SOA"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/pahadigamer"
+        }
+      ]
+    },
+    {
+      "name": "Prateek",
+      "role": "Prateek Shirpurkar",
+      "image": "/img/creators/prateek.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/prateek_yt",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC_qwc3gxud_vmh9UFMWKywQ"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/prateekyt"
+        }
+      ]
+    },
+    {
+      "name": "Payal Gaming",
+      "role": "Payal Dhare",
+      "image": "public/img/creators/payal-gaming.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/payalgamingg",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCwA3yPBSbZpwse6Q0aA2LPg"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/payalgaming"
+        }
+      ]
+    },
+    {
+      "name": "8bit PitajiPlayz",
+      "role": "Sunny Jha",
+      "image": "public/img/creators/8bit-pitajiplayz.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/8bit_pitajiplayz/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC4rnJFlsO1TC9FJMTWMPNdw"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/8bitpitajiplayzz"
+        }
+      ]
+    },
+    {
+      "name": "pot HEAD",
+      "role": "Nihar Saha",
+      "image": "public/img/creators/pot-head.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/ig_pothead/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCLc9DIvJ7qDuBs95HeeWJ1A"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/pothead"
+        }
+      ]
+    },
+    {
+      "name": "Simarpsy",
+      "role": "Simar Sethi",
+      "image": "public/img/creators/simarpsy.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/simar_psy",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC6G2k8Zf90laHyHKl1l8W3g"
+        }
+      ]
+    },
+    {
+      "name": "8bit_rebel",
+      "role": "Ayan Ali",
+      "image": "public/img/creators/8bit-rebel.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/8bit_rebel/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC8FdNWpVMjBrHxv4FTse5rw"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/8bitrebel"
+        }
+      ]
+    },
+    {
+      "name": "Rocky & RDX",
+      "role": "Kaushik Roy Choudhury",
+      "image": "public/img/creators/rocky-rdx.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/haqserocky",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCXuEDdY_5dB_ar0pp7dZIxA"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/s8ulrockyrdx"
+        }
+      ]
+    },
+    {
+      "name": "8bit RusherwOw",
+      "role": "Adil Maniar",
+      "image": "public/img/creators/8bit-rusherwow.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/rusherwow",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC0qZIIZZTbwjkk9MFLc0JWA"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/8bit_rusherwow"
+        }
+      ]
+    },
+    {
+      "name": "Sherlock",
+      "role": "Monika Jeph",
+      "image": "public/img/creators/sherlock.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/sherlock.live/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCapZuwxUYowSOfLDfVA82vg"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/sherlock"
+        }
+      ]
+    },
+    {
+      "name": "SID",
+      "role": "Siddhant Joshi",
+      "image": "public/img/creators/sid.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/s8ul.sid/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC5DKK8zzpG7dt8FLEzT_mnw"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/s8ul_sid"
+        }
+      ]
+    },
+    {
+      "name": "Snax Gaming",
+      "role": "Raj Varma",
+      "image": "public/img/creators/snax-gaming.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/snaxgaming/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCQfBN7Ut5TiZJAhMo_Rgfyw"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/snaxgaming"
+        }
+      ]
+    },
+    {
+      "name": "SOUL VipeR",
+      "role": "Yash Soni",
+      "image": "public/img/creators/soul-viper.jpg",
+      "links": [
+        {
+          "url": "https://instagram.com/soul_viper",
+          "label": "Instagram"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCQ-aRbnit-y0TlR7CpNSJWA"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/soulviper"
+        }
+      ]
+    },
+    {
+      "name": "Willy",
+      "role": "Nishaant Williams",
+      "image": "public/img/creators/willy.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/willygamingg/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCKvROO5I2AUtFA4pjtxJz-w"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/willygaming"
+        }
+      ]
+    },
+    {
+      "name": "Soul Regaltos",
+      "role": "Creator",
+      "image": "public/img/creators/soul-regaltos-youtube.jpg",
+      "links": [
+        {
+          "url": "https://www.instagram.com/soul_regaltos/?hl=en",
+          "label": "Instagram"
+        },
+        {
+          "url": "https://www.youtube.com/channel/UCwFRGieumnh1MrM5F3D65Tg",
+          "label": "YouTube"
+        },
+        {
+          "url": "https://kick.com/regaltos",
+          "label": "Kick"
+        }
+      ]
+    },
+    {
+      "name": "SouL Zeref",
+      "role": "Devdeep Dhar",
+      "image": "public/img/creators/soul-zeref.jpg",
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/soul_zeref/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC0kGLKFjnuCqndpovCaREGA"
+        },
+        {
+          "label": "Kick",
+          "url": "https://kick.com/soulzeref"
+        }
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "game": "BGMI (Team SouL)",
+      "status": "Active Roster",
+      "featuredRoster": true,
+      "hasDetailView": true,
+      "roster": [
+        {
+          "name": "Nakul",
+          "tag": "Nakul Sharma",
+          "role": "IGL / Captain",
+          "origin": "India",
+          "joined": "January 2024",
+          "image": "",
+          "achievement": "Best IGL — BGIS 2026 & CEGC 2025; BGMS S3 (2024), BGIS 2026 & BMSD 2026 Champion",
+          "note": "Joined from Blind Esports in Jan 2024 and stepped up as Team SouL's composed In-Game Leader and captain."
+        },
+        {
+          "name": "Joker",
+          "tag": "Khush Singh",
+          "role": "Support / Assaulter",
+          "origin": "India",
+          "joined": "Jan 2024 (1st stint) · Jul 2025 (rejoined)",
+          "image": "",
+          "achievement": "BGMS S3 (2024), BMPS 2024 (with Revenant XSpark), BGIS 2026 & BMSD 2026 Champion",
+          "note": "Multi-time LAN champion offering reliable clutch support and firepower across SouL's biggest runs."
+        },
+        {
+          "name": "Goblin",
+          "tag": "Harsh Paudwal",
+          "role": "Fragger / Assaulter",
+          "origin": "Mumbai, Maharashtra, India",
+          "joined": "Mar 2022 (1st stint) · May 2025 (rejoined)",
+          "image": "",
+          "achievement": "BMPS S1 (2022), BGIS 2026, BMSD 2026 & Chennai Esports Global Championship 2025 Champion",
+          "note": "Known as one of India's most aggressive and explosive fraggers; also represented Team SouL at PMWI 2022 and PMGC."
+        },
+        {
+          "name": "Legit",
+          "tag": "Yash Choudhary",
+          "role": "Assaulter",
+          "origin": "India",
+          "joined": "May 2025",
+          "image": "",
+          "achievement": "Finals MVP — BGIS 2026 & BMSD 2026; Fan Favorite & Grenadier Award winner",
+          "note": "Joined from Medal Esports and quickly became one of the most decorated fraggers in the Indian BGMI circuit."
+        },
+        {
+          "name": "Thunder",
+          "tag": "Aaryaman Seth",
+          "role": "Assaulter",
+          "origin": "India",
+          "joined": "September 2025",
+          "image": "",
+          "achievement": "BGIS 2026 & Chennai Esports Global Championship 2025 Champion; PMGC 2026 participant",
+          "note": "Rose through MegaStars and Medal Esports before locking in his spot on Team SouL's championship roster."
+        },
+        {
+          "name": "Ayogi",
+          "tag": "Rahul",
+          "role": "Head Coach",
+          "isCoach": true,
+          "origin": "India",
+          "joined": "Jan 2024 (Analyst) · Jul 2025 (Head Coach)",
+          "image": "",
+          "achievement": "BGIS 2026, BMSD 2026, CEGC 2025 & BGMS S3 (2024) Champion with Team SouL; BMPS 2023 Champion (Blind Esports)",
+          "note": "Joined from Blind Esports as an analyst in January 2024 and took over as Team SouL's Head Coach in July 2025 — guiding tactical discipline and championship consistency."
+        }
+      ],
+      "teamJourney": {
+        "tagline": "From Mortal's iconic PUBG Mobile phenomenon to a multi-era BGMI championship powerhouse under the S8UL banner.",
+        "milestones": [
+          {
+            "year": "2018–2019",
+            "title": "The Rise of Team SouL",
+            "text": "Led by Naman \"Mortal\" Mathur, Team SouL became the emotional heartbeat of Indian PUBG Mobile — building one of the most loyal fanbases in esports."
+          },
+          {
+            "year": "2020",
+            "title": "Team SouL × 8Bit = S8UL",
+            "text": "Team SouL merged with 8Bit to form S8UL, uniting competitive legacy with professional infrastructure and creator culture."
+          },
+          {
+            "year": "2022",
+            "title": "BMPS Season 1 & PMWI Stage",
+            "text": "With Goblin and the iconic 2022 lineup, Team SouL lifted the BMPS Season 1 trophy and represented India on the international PMWI stage."
+          },
+          {
+            "year": "2024",
+            "title": "The New Era & BGMS S3 Title",
+            "text": "Nakul, Joker, and analyst Ayogi joined from Blind Esports — launching a new championship era highlighted by BGMS Season 3 victory."
+          },
+          {
+            "year": "2025",
+            "title": "Roster Evolution & Coach Ayogi",
+            "text": "Goblin returned, Legit and Thunder joined, Joker rejoined, and Ayogi stepped up as Head Coach — winning the Chennai Esports Global Championship 2025."
+          },
+          {
+            "year": "2026",
+            "title": "BGIS & BMSD 2026 Champions",
+            "text": "Team SouL dominated India's biggest stages, winning both BGIS 2026 and BMSD 2026 and competing at PMGC 2026."
+          }
+        ]
+      },
+      "achievements": [
+        {
+          "year": "2019",
+          "text": "PMIS 2019",
+          "place": 1
+        },
+        {
+          "year": "2019",
+          "text": "PMCO 2019 · India Spring Split",
+          "place": 1
+        },
+        {
+          "year": "2022",
+          "text": "BMPS S1",
+          "place": 1
+        },
+        {
+          "year": "2026",
+          "text": "BGIS 2026",
+          "place": 1
+        },
+        {
+          "year": "2026",
+          "text": "BMSD 2026",
+          "place": 1
+        }
+      ]
+    },
+    {
+      "game": "Free Fire (FF)",
+      "status": "Active Roster",
+      "roster": [
+        {
+          "name": "Prince"
+        },
+        {
+          "name": "Jack"
+        },
+        {
+          "name": "Bunny"
+        },
+        {
+          "name": "Troll"
+        },
+        {
+          "name": "Noor"
+        }
+      ],
+      "achievements": []
+    },
+    {
+      "game": "Apex Legends",
+      "status": "Active Roster",
+      "roster": [
+        {
+          "name": "Sharky"
+        },
+        {
+          "name": "Legacy"
+        },
+        {
+          "name": "Jesko"
+        },
+        {
+          "name": "Rogers",
+          "tag": "Coach",
+          "isCoach": true
+        }
+      ],
+      "achievements": [
+        {
+          "year": "2026",
+          "place": 2,
+          "text": "ALGS 2026 Split 1 Pro League — APAC South"
+        }
+      ]
+    },
+    {
+      "game": "Chess",
+      "status": "Active",
+      "roster": [
+        {
+          "name": "Nihal"
+        }
+      ],
+      "achievements": [
+        {
+          "year": "2026",
+          "place": 1,
+          "text": "Tata Steel Chess India 2026 — Open Rapid"
+        },
+        {
+          "year": "2026",
+          "place": 1,
+          "text": "Bullet Chess Championship 2026"
+        },
+        {
+          "year": "2026",
+          "place": 2,
+          "text": "Tata Steel Chess India 2026 — Open Blitz"
+        }
+      ]
+    },
+    {
+      "game": "Trackmania (TM)",
+      "status": "Active",
+      "roster": [
+        {
+          "name": "Spark"
+        }
+      ],
+      "achievements": [
+        {
+          "year": "",
+          "place": 1,
+          "text": "Trackmania India Cup"
+        },
+        {
+          "year": "",
+          "place": 1,
+          "text": "Trackmania Asia Cup"
+        }
+      ]
+    },
+    {
+      "game": "Honor of Kings (HoK)",
+      "status": "Active Roster",
+      "roster": [
+        {
+          "name": "TTranquil"
+        },
+        {
+          "name": "Kael"
+        },
+        {
+          "name": "Kyoung9"
+        },
+        {
+          "name": "Ch1pz"
+        },
+        {
+          "name": "Nev"
+        },
+        {
+          "name": "Pluto"
+        },
+        {
+          "name": "WoodWind",
+          "tag": "Coach",
+          "isCoach": true
+        }
+      ],
+      "achievements": [
+        {
+          "year": "",
+          "place": 1,
+          "text": "KIC India Qualifier"
+        },
+        {
+          "year": "",
+          "place": 2,
+          "text": "KWC India Qualifier"
+        }
+      ]
+    },
+    {
+      "game": "PUBG PC",
+      "status": "Active Roster",
+      "roster": [
+        {
+          "name": "Snipaul"
+        },
+        {
+          "name": "Unforgiven"
+        },
+        {
+          "name": "Anarchyyy"
+        },
+        {
+          "name": "M1cro"
+        },
+        {
+          "name": "ALTPusher"
+        },
+        {
+          "name": "Saviour",
+          "tag": "Coach",
+          "isCoach": true
+        }
+      ],
+      "achievements": [
+        {
+          "year": "2026",
+          "place": 1,
+          "text": "PUBG India Challenge (PIC) 2026"
+        }
+      ]
+    },
+    {
+      "game": "EA FC",
+      "status": "Active",
+      "roster": [
+        {
+          "name": "Jonny"
+        }
+      ],
+      "achievements": []
+    },
+    {
+      "game": "Fighting Games",
+      "status": "Active Roster",
+      "roster": [
+        {
+          "name": "Soul",
+          "role": "Tekken 8"
+        },
+        {
+          "name": "WeakAkuma",
+          "role": "Tekken 8"
+        },
+        {
+          "name": "AkArhaan",
+          "role": "Tekken 8"
+        },
+        {
+          "name": "BHaunt",
+          "role": "SF6 / Fatal Fury"
+        },
+        {
+          "name": "Prince",
+          "role": "SF6 / Fatal Fury"
+        },
+        {
+          "name": "Closing Regent",
+          "role": "SF6 / Fatal Fury"
+        }
+      ],
+      "achievements": []
+    },
+    {
+      "game": "Pokémon UNITE (PU)",
+      "status": "Active Roster",
+      "roster": [
+        {
+          "name": "Allmight"
+        },
+        {
+          "name": "Wolf"
+        },
+        {
+          "name": "Ventee"
+        },
+        {
+          "name": "Kai"
+        },
+        {
+          "name": "Novo"
+        }
+      ],
+      "achievements": [
+        {
+          "year": "2023",
+          "place": 1,
+          "text": "Pokémon UNITE Championship Series India Qualifier 2023"
+        },
+        {
+          "year": "2024",
+          "place": 1,
+          "text": "Pokémon UNITE Championship Series India Qualifier 2024"
+        },
+        {
+          "year": "2025",
+          "place": 1,
+          "text": "Pokémon UNITE Championship Series India Qualifier 2025"
+        },
+        {
+          "year": "2026",
+          "place": 1,
+          "text": "Pokémon UNITE Championship Series India Qualifier 2026"
+        },
+        {
+          "year": "",
+          "place": 1,
+          "text": "Pokémon UNITE Aeos Crown — India Qualifier"
+        },
+        {
+          "year": "",
+          "place": 2,
+          "text": "Pokémon UNITE Winter Tournament"
+        },
+        {
+          "year": "2022",
+          "place": 3,
+          "text": "Pokémon UNITE India Open 2022"
+        },
+        {
+          "year": "2023",
+          "place": 3,
+          "text": "Pokémon UNITE Asia Champions League (PUACL) 2023"
+        }
+      ]
+    },
+    {
+      "game": "Go",
+      "status": "Active",
+      "roster": [
+        {
+          "name": "Bleezboi"
+        }
+      ],
+      "achievements": []
+    },
+    {
+      "game": "Mobile Legends (ML)",
+      "status": "Under Rebuild",
+      "roster": [
+        {
+          "name": "Apex"
+        },
+        {
+          "name": "Romcom"
+        },
+        {
+          "name": "Asuna"
+        }
+      ],
+      "achievements": []
+    }
+  ]
+}
