@@ -12,7 +12,10 @@ export default defineConfig(({ mode }) => {
       configurePreviewServer(server) { server.middlewares.use(api); },
     }],
     server: { port: Number(env.PORT || 8080) },
-    preview: { port: Number(env.PORT || 8080) },
+    preview: {
+      port: Number(env.PORT || 8080),
+      allowedHosts: ['s8ul-website-new.onrender.com'],
+    },
     build: { sourcemap: false },
   };
 });
