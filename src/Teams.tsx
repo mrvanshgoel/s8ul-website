@@ -2,6 +2,7 @@ import { siteCopy } from './siteCopy';
 import { useEffect, useState } from 'react';
 import { ArrowUpRight, ImagePlus, Trophy, X } from 'lucide-react';
 import archive from './data/archive.json';
+import pictureFallbacks from './data/roster-picture-fallbacks.json';
 import './teams.css';
 
 type Player = { name: string; role?: string; tag?: string; isCoach?: boolean; image?: string; achievement?: string; achievementImage?: string; note?: string };
@@ -9,6 +10,7 @@ type Result = { year?: string; place?: number; text: string; image?: string };
 type Team = { game: string; status?: string; roster?: Player[]; achievements?: Result[]; hasDetailView?: boolean; teamJourney?: { tagline?: string } };
 const teams: Team[] = archive.teams;
 type Pictures = Record<string, string>;
+const fallbacks: Pictures = pictureFallbacks;
 function assetPath(path?: string) {
   return path ? (/^https?:\/\//i.test(path) || path.startsWith('/') ? path : '/' + path.replace(/^(public\/|assets\/)/, '')) : '';
 }
@@ -121,7 +123,7 @@ export default function Teams({ admin = false }: { admin?: boolean }) {
         {teams[adminTeam].roster?.map((p, i) => {
           const key = `p-${adminTeam}-${i}`;
           return <article className="explorer-card" key={key}>
-            <Picture kind="player" name={p.name} src={assetPath(p.image) || pictures[key]} /><h3>{p.name}</h3>
+            <Picture kind="player" name={p.name} src={assetPath(p.image) || pictures[key] || fallbacks[key]} /><h3>{p.name}</h3>
             {controls(key, p.image)}
             <div className="player-award-picture"><p>Achievement picture</p>
               <Picture kind="result" name={p.name + ' achievement'} src={assetPath(p.achievementImage) || pictures['award-' + key]} />
@@ -133,7 +135,7 @@ export default function Teams({ admin = false }: { admin?: boolean }) {
       <h2>Team achievements</h2><div className="explorer-grid">
         {teams[adminTeam].achievements?.map((a, i) => {
           const key = `a-${adminTeam}-${i}`;
-          return <article className="explorer-card" key={key}><Picture kind="result" name={a.text} src={assetPath(a.image) || pictures[key]} />
+          return <article className="explorer-card" key={key}><Picture kind="result" name={a.text} src={assetPath(a.image) || pictures[key] || fallbacks[key]} />
             <h3>{a.text}</h3>{controls(key, a.image)}</article>;
         })}
       </div>
@@ -154,7 +156,7 @@ export default function Teams({ admin = false }: { admin?: boolean }) {
         {open && <div className="team-detail">
           <div className="roster-list"><span className="detail-label">ROSTER</span>
             {(team.roster || []).map((player, i) => <div className="roster-person team-player-row" key={i}>
-              <Picture kind="player" name={player.name} src={assetPath(player.image) || pictures[`p-${index}-${i}`]} />
+              <Picture kind="player" name={player.name} src={assetPath(player.image) || pictures[`p-${index}-${i}`] || fallbacks[`p-${index}-${i}`]} />
               <strong>{player.name}</strong><small>{player.role || (player.isCoach ? 'Coach' : player.tag || '')}</small>
             </div>)}
           </div>
@@ -179,7 +181,7 @@ export default function Teams({ admin = false }: { admin?: boolean }) {
           {tab === 'roster' ? (current.roster || []).map((player, i) => {
             const key = `p-${exploring}-${i}`;
             return <article className="explorer-card" key={key}>
-              <Picture kind="player" name={player.name} src={assetPath(player.image) || pictures[key]} />
+              <Picture kind="player" name={player.name} src={assetPath(player.image) || pictures[key] || fallbacks[key]} />
               <h3>{player.name}</h3><p>{player.role || (player.isCoach ? 'Coach' : player.tag || 'Player')}</p>
               {player.note && <p>{player.note}</p>}
               {controls(key, player.image)}
@@ -187,7 +189,7 @@ export default function Teams({ admin = false }: { admin?: boolean }) {
           }) : firstPlaces.map(({ result, index: i }) => {
             const key = `a-${exploring}-${i}`;
             return <article className="explorer-card" key={key}>
-              <Picture kind="result" name={result.text} src={assetPath(result.image) || pictures[key]} />
+              <Picture kind="result" name={result.text} src={assetPath(result.image) || pictures[key] || fallbacks[key]} />
               <h3>{result.text}</h3><p>{[result.year, result.place ? 'Place ' + result.place : ''].filter(Boolean).join(' · ') || 'Recorded result'}</p>
               {controls(key, result.image)}
             </article>;

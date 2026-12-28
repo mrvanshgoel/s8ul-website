@@ -19,6 +19,21 @@ export function pictureApi(uri: string, dbName: string, adminPassword: string, l
   }
   return async (req: IncomingMessage, res: ServerResponse, next: () => void) => {
     const path = req.url?.split('?')[0];
+    if (path === '/api/live' || path === '/api/jerseys') {
+      res.setHeader('Content-Type', 'application/json');
+      res.setHeader('Cache-Control', 'no-store');
+      if (req.method !== 'GET') { res.statusCode = 405; res.end('{}'); return; }
+      try {
+        const base = (liveConfig?.baseUrl || 'http://127.0.0.1:8081').replace(/\/+$/, '');
+        const response = await fetch(base + path, { signal: AbortSignal.timeout(25000) });
+        if (!response.ok) throw new Error('Upstream unavailable');
+        res.end(JSON.stringify(await response.json()));
+      } catch {
+        res.statusCode = 502;
+        res.end(JSON.stringify({ error: 'S8UL Live API is unavailable.' }));
+      }
+      return;
+    }
     if (path !== '/api/team-pictures' && path !== '/api/admin-session' && path !== '/api/site-content' && path !== '/api/live-channel') return next();
     res.setHeader('Content-Type', 'application/json');
     res.setHeader('Cache-Control', 'no-store');

@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 
-export const API_BASE_URL = (import.meta.env.VITE_S8UL_LIVE_API_URL || 'http://127.0.0.1:8081').replace(/\/+$/, '');
 export type LiveChannel = {
   channelId?: string; name: string; avatar?: string | null; platform: 'youtube' | 'kick';
   isLive?: boolean; status?: 'live' | 'offline' | 'unavailable';
@@ -14,7 +13,7 @@ export function safeUrl(value?: string | null) {
   } catch { return ''; }
 }
 async function request<T>(path: string, signal: AbortSignal): Promise<T> {
-  const response = await fetch(API_BASE_URL + path, { signal });
+  const response = await fetch(path, { signal });
   if (!response.ok) throw new Error('API unavailable');
   return response.json() as Promise<T>;
 }
