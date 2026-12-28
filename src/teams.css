@@ -211,3 +211,30 @@
   object-fit: contain;
   object-position: center;
 }
+.team-picture-result { position: relative; }
+.explorer-card .team-picture-result > img,
+.player-award-picture .team-picture-result > img {
+  position: absolute;
+  inset: 0;
+}
+.team-picture-result .award-art-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: linear-gradient(135deg, #172b3c, #284d68);
+  color: #fff;
+}
+.team-picture-result .award-art-fallback img {
+  width: auto;
+  height: 72%;
+  max-width: 38%;
+  object-fit: contain;
+}
+.team-picture-result .award-art-fallback span {
+  font: 600 clamp(12px, 1.5vw, 20px)/1.1 var(--display);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}

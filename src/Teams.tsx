@@ -1,6 +1,6 @@
 import { siteCopy } from './siteCopy';
 import { useEffect, useState } from 'react';
-import { ArrowUpRight, ImagePlus, Trophy, X } from 'lucide-react';
+import { ArrowUpRight, ImagePlus, X } from 'lucide-react';
 import archive from './data/archive.json';
 import pictureFallbacks from './data/roster-picture-fallbacks.json';
 import './teams.css';
@@ -36,7 +36,11 @@ function Picture({ src, name, kind }: { src: string; name: string; kind: 'player
   useEffect(() => setFailed(false), [src]);
   return <div className={'team-picture team-picture-' + kind}>
     {src && !failed ? <img src={src} alt={name} onError={() => setFailed(true)} /> :
-      kind === 'player' ? <span aria-hidden="true">{name.slice(0, 2).toUpperCase()}</span> : <Trophy aria-hidden="true" size={28} />}
+      kind === 'player' ? <span aria-hidden="true">{name.slice(0, 2).toUpperCase()}</span> :
+        <div className="award-art-fallback" aria-label={'Achievement artwork unavailable for ' + name}>
+          <img src="/img/team-soul-logo.png" alt="" />
+          <span>Artwork unavailable</span>
+        </div>}
   </div>;
 }
 export default function Teams({ admin = false }: { admin?: boolean }) {
